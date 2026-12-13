@@ -88,8 +88,6 @@ For local development, you can open the project folder in Visual Studio Code and
 - The contact form is part of the front-end interface. A backend or form service would be needed to receive and process submitted messages.
 - Some visual resources, including fonts, are loaded from external services and may require an internet connection.
 
-## Contact
-
 ---
 
 Made with curiosity and appreciation for the little wonders of nature.
