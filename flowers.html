@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Flowers | Insectolandya</title>
+</head>
+<body>
+    <header class="head">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span class="logo-mark">i</span> Insectolandya</a>
+            <ul class="nav-links">
+                <li><a href="insects.html">Insects</a></li>
+                <li><a href="reptiles.html">Reptiles</a></li>
+                <li><a href="flowers.html">Flowers</a></li>
+                <li><a href="map.html">MapaAnimalesco</a></li>
+                <li><a href="important.html">Importance</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero hero-small">
+            <span class="eyebrow">Flowers</span>
+            <h1>Discover flowers and their charms between insects and gardens</h1>
+            <p>A gentle page to learn about flowers, colors and connections with nature.</p>
+        </section>
+        <section class="section insect-filter">
+            <div class="search-panel">
+                <div class="search-bar">
+                    <input id="searchInput" type="search" placeholder="Search for a flower..." aria-label="Search flower">
+                    <button id="clearSearch" type="button" class="btn btn-outlined">Clear</button>
+                </div>
+                <div class="letter-filter" id="letterFilter">
+                    <button type="button" class="letter-btn active" data-letter="">All</button>
+                    <button type="button" class="letter-btn" data-letter="A">A</button>
+                    <button type="button" class="letter-btn" data-letter="B">B</button>
+                    <button type="button" class="letter-btn" data-letter="C">C</button>
+                    <button type="button" class="letter-btn" data-letter="D">D</button>
+                    <button type="button" class="letter-btn" data-letter="E">E</button>
+                    <button type="button" class="letter-btn" data-letter="G">G</button>
+                    <button type="button" class="letter-btn" data-letter="L">L</button>
+                    <button type="button" class="letter-btn" data-letter="O">O</button>
+                    <button type="button" class="letter-btn" data-letter="R">R</button>
+                    <button type="button" class="letter-btn" data-letter="T">T</button>
+                    <button type="button" class="letter-btn" data-letter="V">V</button>
+                </div>
+            </div>
+            <div class="cards-grid" id="insectGrid">
+                <article class="card insect-card" data-name="Amaryllis" data-letter="A" data-subtypes='["Red Amaryllis", "White Amaryllis", "Pink Amaryllis"]'>
+                    <h3>Amaryllis</h3>
+                    <p>Elegant flower with soft petals and vibrant colors.</p>
+                </article>
+                <article class="card insect-card" data-name="Begonia" data-letter="B" data-subtypes='["Ruby Begonia", "Bronze Begonia", "Silver Begonia"]'>
+                    <h3>Begonia</h3>
+                    <p>Decorative leaves and delicate flowers in soft tones.</p>
+                </article>
+                <article class="card insect-card" data-name="Camellia" data-letter="C" data-subtypes='["Japanese Camellia", "Sasanqua Camellia", "Reticulata Camellia"]'>
+                    <h3>Camellia</h3>
+                    <p>Resistant flower with velvety petals and subtle fragrance.</p>
+                </article>
+                <article class="card insect-card" data-name="Dahlia" data-letter="D" data-subtypes='["Simple Dahlia", "Double Dahlia", "Dwarf Dahlia"]'>
+                    <h3>Dahlia</h3>
+                    <p>Exuberant flowers in varied shapes and intense colors.</p>
+                </article>
+                <article class="card insect-card" data-name="Eucalyptus" data-letter="E" data-subtypes='["Globulus Eucalyptus", "Gray Eucalyptus", "Blue Eucalyptus"]'>
+                    <h3>Eucalyptus</h3>
+                    <p>Tree with small flowers and aromatic leaves.</p>
+                </article>
+                <article class="card insect-card" data-name="Gardenia" data-letter="G" data-subtypes='["Jasmine Gardenia", "Augusta Gardenia", "Thunbergia Gardenia"]'>
+                    <h3>Gardenia</h3>
+                    <p>Fragrant white flower and shiny leaves.</p>
+                </article>
+                <article class="card insect-card" data-name="Lavender" data-letter="L" data-subtypes='["English Lavender", "French Lavender", "Spanish Lavender"]'>
+                    <h3>Lavender</h3>
+                    <p>Purple fragrant spikes and calming properties.</p>
+                </article>
+                <article class="card insect-card" data-name="Daisy" data-letter="D" data-subtypes='["White Daisy", "Yellow Daisy", "Pink Daisy"]'>
+                    <h3>Daisy</h3>
+                    <p>Simple and joyful flower with radiating petals.</p>
+                </article>
+                <article class="card insect-card" data-name="Orchid" data-letter="O" data-subtypes='["Phalaenopsis Orchid", "Dendrobium Orchid", "Cattleya Orchid"]'>
+                    <h3>Orchid</h3>
+                    <p>Exotic flower with unique shapes and dazzling colors.</p>
+                </article>
+                <article class="card insect-card" data-name="Rose" data-letter="R" data-subtypes='["Red Rose", "White Rose", "Yellow Rose"]'>
+                    <h3>Rose</h3>
+                    <p>Symbol of love with soft petals and protective thorns.</p>
+                </article>
+                <article class="card insect-card" data-name="Tulip" data-letter="T" data-subtypes='["Dutch Tulip", "Wild Tulip", "Black Tulip"]'>
+                    <h3>Tulip</h3>
+                    <p>Elegant cup-shaped flower with varied colors.</p>
+                </article>
+                <article class="card insect-card" data-name="Violet" data-letter="V" data-subtypes='["African Violet", "Persian Violet", "Violet from Para"]'>
+                    <h3>Violet</h3>
+                    <p>Small and delicate flower with sweet fragrance.</p>
+                </article>
+            </div>
+            <p class="no-results" id="noResults">No flowers found for your search.</p>
+        </section>
+        <section class="section cards-grid">
+            <article class="card">
+                <h2>Natural Beauty</h2>
+                <p>Flowers bring color and life to gardens, attracting insects and enchanting eyes.</p>
+            </article>
+            <article class="card">
+                <h2>Connection with Nature</h2>
+                <p>Each flower tells a story of growth, pollination and renewal.</p>
+            </article>
+        </section>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div class="modal-body" id="modal-body">
+                <div class="modal-image" id="modal-image"></div>
+                <div class="modal-details" id="modal-details"></div>
+            </div>
+            <div class="modal-grid" id="modal-grid"></div>
+            <div id="modal-sub-info" class="modal-sub-info"></div>
+        </div>
+    </div>
+    <div id="info-panel" class="info-panel">
+        <div class="info-content">
+            <span class="info-close">&times;</span>
+            <h2 id="info-title"></h2>
+            <div id="info-details"></div>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>Insectolandya • A journey through charming flowers.</p>
+    </footer>
+    <script>
+        const cardSoundMap = {
+            Amaryllis: 'The amaryllis perfumes the garden with a soft breeze.',
+            Begonia: 'The begonia murmuring between shadows of bright leaves.',
+            Camellia: 'The camellia opens with soft and calm petals.',
+            Dahlia: 'The dahlia blooms with intense colors and gentle joy.',
+            Eucalyptus: 'The eucalyptus exhales a fresh aroma like wind in the forest.',
+            Gardenia: 'The gardenia offers a sweet and enveloping fragrance.',
+            Lavender: 'The lavender whispers calm notes of perfumed field.',
+            Daisy: 'The daisy shines with simplicity and gentle joy.',
+            Orchid: 'The orchid exhales a mysterious and delicate beauty.',
+            Rose: 'The rose perfumes the air with romance and velvety petals.',
+            Tulip: 'The tulip opens its colors like music for the eyes.',
+            Violet: 'The violet sings a small floral charm in sweetness.'
+        };
+
+        const cardInfoMap = {
+            Amaryllis: {
+                habitat: 'Tropical and subtropical gardens.',
+                diet: 'Water and soil nutrients.',
+                behavior: 'Blooms in specific periods, attracts pollinators.',
+                curiosities: 'Symbol of pride and success in some cultures.'
+            },
+            Begonia: {
+                habitat: 'Humid forests and shaded gardens.',
+                diet: 'Fertile soil and regular water.',
+                behavior: 'Blooms year-round, prefers shade.',
+                curiosities: 'More than 1,800 known species.'
+            },
+            Camellia: {
+                habitat: 'Temperate and subtropical regions.',
+                diet: 'Acidic and well-drained soil.',
+                behavior: 'Blooms in winter, cold resistant.',
+                curiosities: 'National flower of Japan.'
+            },
+            Dahlia: {
+                habitat: 'Gardens and open fields.',
+                diet: 'Soil rich in organic matter.',
+                behavior: 'Blooms in summer and autumn.',
+                curiosities: 'Native to Mexico, named after Anders Dahl.'
+            },
+            Eucalyptus: {
+                habitat: 'Australian forests and plantations.',
+                diet: 'Well-drained soil and sunlight.',
+                behavior: 'Grows quickly, attracts bees.',
+                curiosities: 'Essential oil used in medicines.'
+            },
+            Gardenia: {
+                habitat: 'Tropical and subtropical gardens.',
+                diet: 'Acidic and humid soil.',
+                behavior: 'Blooms in summer, strong fragrance.',
+                curiosities: 'Fragrance used in perfumes.'
+            },
+            Lavender: {
+                habitat: 'Mediterranean fields and gardens.',
+                diet: 'Dry and sunny soil.',
+                behavior: 'Attracts butterflies and bees.',
+                curiosities: 'Used for relaxation and aromatherapy.'
+            },
+            Daisy: {
+                habitat: 'Meadows and gardens.',
+                diet: 'Common soil and sunlight.',
+                behavior: 'Blooms in spring and summer.',
+                curiosities: 'Symbol of innocence and purity.'
+            },
+            Orchid: {
+                habitat: 'Tropical forests and mountains.',
+                diet: 'Organic soil and moisture.',
+                behavior: 'Exotic and varied flowers.',
+                curiosities: 'More than 25,000 known species.'
+            },
+            Rose: {
+                habitat: 'Gardens and temperate regions.',
+                diet: 'Fertile soil and irrigation.',
+                behavior: 'Blooms in spring and summer.',
+                curiosities: 'Symbol of love and passion.'
+            },
+            Tulip: {
+                habitat: 'Fields and gardens in Holland.',
+                diet: 'Well-drained soil.',
+                behavior: 'Blooms in spring.',
+                curiosities: 'National flower of Holland.'
+            },
+            Violet: {
+                habitat: 'Shaded forests and gardens.',
+                diet: 'Humid and rich soil.',
+                behavior: 'Small and fragrant flowers.',
+                curiosities: 'Used in cooking and medicine.'
+            }
+        };
+
+        const cardImageMap = {
+            Amaryllis: 'Images/A/amaryllis.jpg',
+            Begonia: 'Images/B/begonia.jpg',
+            Camellia: 'Images/C/camellia.jpg',
+            Dahlia: 'Images/D/dahlia.jpg',
+            Eucalyptus: 'Images/E/eucalyptus.jpg',
+            Gardenia: 'Images/G/gardenia.jpg',
+            Lavender: 'Images/L/lavender.jpg',
+            Daisy: 'Images/D/daisy.jpg',
+            Orchid: 'Images/O/orchid.jpg',
+            Rose: 'Images/R/rose.jpg',
+            Tulip: 'Images/T/tulip.jpg',
+            Violet: 'Images/V/violet.jpg'
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.getElementById('searchInput');
+            const clearSearch = document.getElementById('clearSearch');
+            const letterButtons = document.querySelectorAll('.letter-btn');
+            const insectCards = document.querySelectorAll('.insect-card');
+            const noResults = document.getElementById('noResults');
+            let activeLetter = '';
+
+            if (!searchInput || !clearSearch || !noResults || !letterButtons.length || !insectCards.length) {
+                // Page does not contain the filter/search UI, so do nothing.
+                return;
+            }
+
+            function playText(text) {
+                if ('speechSynthesis' in window) {
+                    window.speechSynthesis.cancel();
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.rate = 0.95;
+                    utterance.pitch = 1.05;
+                    utterance.lang = 'en-US';
+                    window.speechSynthesis.speak(utterance);
+                } else {
+                    alert('Your browser does not support voice audio.');
+                }
+            }
+
+            function createInfoButton(card) {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'info-btn';
+                button.setAttribute('aria-label', `Information about ${card.dataset.name}`);
+                button.innerHTML = `<span class="info-icon"></span> Info`;
+                button.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    showInfoPanel(card.dataset.name);
+                });
+                card.appendChild(button);
+            }
+
+            function showInfoPanel(name) {
+                const infoPanel = document.getElementById('info-panel');
+                const infoTitle = document.getElementById('info-title');
+                const infoDetails = document.getElementById('info-details');
+                const info = cardInfoMap[name];
+
+                if (infoPanel && infoTitle && infoDetails && info) {
+                    infoTitle.textContent = `Information about ${name}`;
+                    infoDetails.innerHTML = `
+                    <p><strong>Habitat:</strong> ${info.habitat}</p>
+                    <p><strong>Diet:</strong> ${info.diet}</p>
+                    <p><strong>Behavior:</strong> ${info.behavior}</p>
+                    <p><strong>Curiosities:</strong> ${info.curiosities}</p>
+                `;
+                    infoPanel.style.display = 'block';
+                }
+            }
+
+            function showSubtypeInfo(name, subtype) {
+                const modalSubInfo = document.getElementById('modal-sub-info');
+                const info = cardInfoMap[name];
+
+                if (modalSubInfo && info) {
+                    modalSubInfo.innerHTML = `
+                    <div class="sub-info-card">
+                        <h4>${subtype}</h4>
+                        <p><strong>nota:</strong> ${info.nota || 'Not available.'}</p>
+                        <p><strong>Queen:</strong> ${info.queen || 'Not available.'}</p>
+                        <p><strong>Workers:</strong> ${info.workers || 'Not available.'}</p>
+                        <p><strong>Drones:</strong> ${info.Drones || 'Not available.'}</p>
+                        <p><strong>Habitat:</strong> ${info.habitat}</p>
+                        <p><strong>Diet:</strong> ${info.diet}</p>
+                        <p><strong>Behavior:</strong> ${info.behavior}</p>
+                        <p><strong>Curiosities:</strong> ${info.curiosities}</p>
+                        <p><strong>Curiosities:</strong> ${info.curiosities}</p>
+                        <p><strong>Ecological Importance:</strong> ${info.Ecological_Importance || 'Not available.'}</p>
+                        <p><strong>Curiosities:'Five_Eyes'</strong> ${info.Curiosities, 'Five_Eyes' || 'Not available.'}</p>
+
+
+                    </div>
+                `;
+                    modalSubInfo.style.display = 'block';
+                }
+            }
+
+            function normalizeText(text) {
+                return text
+                    .normalize('NFD')
+                    .replace(/[\u0300-\u036f]/g, '')
+                    .toLowerCase();
+            }
+
+            function filterInsects() {
+                const query = normalizeText(searchInput.value.trim());
+                let visibleCount = 0;
+
+                insectCards.forEach(card => {
+                    const name = normalizeText(card.dataset.name);
+                    const letter = normalizeText(card.dataset.letter);
+                    const matchesLetter = !activeLetter || letter === activeLetter;
+                    const matchesSearch = !query || name.includes(query);
+
+                    if (matchesLetter && matchesSearch) {
+                        card.style.display = '';
+                        visibleCount += 1;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                noResults.style.display = visibleCount ? 'none' : 'block';
+            }
+
+            function setActiveLetter(letterButton) {
+                letterButtons.forEach(button => button.classList.remove('active'));
+                letterButton.classList.add('active');
+                activeLetter = normalizeText(letterButton.dataset.letter);
+                searchInput.value = '';
+                filterInsects();
+            }
+
+            letterButtons.forEach(button => {
+                button.type = 'button';
+                button.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    setActiveLetter(button);
+                });
+            });
+
+            const allButton = document.querySelector('.letter-btn[data-letter=""]');
+
+            searchInput.addEventListener('input', () => {
+                activeLetter = '';
+                letterButtons.forEach(button => button.classList.remove('active'));
+                if (allButton) allButton.classList.add('active');
+                filterInsects();
+            });
+
+            searchInput.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter') {
+                    event.preventDefault();
+                    filterInsects();
+                }
+            });
+
+            searchInput.addEventListener('search', (event) => {
+                event.preventDefault();
+                filterInsects();
+            });
+
+            clearSearch.addEventListener('click', () => {
+                searchInput.value = '';
+                activeLetter = '';
+                letterButtons.forEach(button => button.classList.remove('active'));
+                if (allButton) allButton.classList.add('active');
+                filterInsects();
+            });
+
+            insectCards.forEach(card => createInfoButton(card));
+            filterInsects();
+
+            // Modal functionality
+            const modal = document.getElementById('modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalBody = document.getElementById('modal-body');
+            const modalImage = document.getElementById('modal-image');
+            const modalDetails = document.getElementById('modal-details');
+            const modalGrid = document.getElementById('modal-grid');
+            const modalSubInfo = document.getElementById('modal-sub-info');
+            const closeBtn = document.querySelector('.close');
+
+            if (modal && modalTitle && modalBody && modalGrid && closeBtn) {
+                insectCards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        const name = card.dataset.name;
+                        const subtypes = JSON.parse(card.dataset.subtypes || '[]');
+                        const description = card.querySelector('p')?.textContent?.trim() || '';
+                        const imageSrc = cardImageMap[name] || '';
+                        const info = cardInfoMap[name] || {};
+
+                        modalTitle.textContent = `${name}`;
+                        if (modalImage) {
+                            if (imageSrc) {
+                                modalImage.innerHTML = `<img src="${imageSrc}" alt="${name}" onerror="this.parentElement.classList.add('image'); this.style.display = 'none';" />`;
+                            } else {
+                                modalImage.innerHTML = `<div class="image-placeholder">No image available</div>`;
+                            }
+                        }
+
+                        if (modalDetails) {
+                            modalDetails.innerHTML = `
+                            ${description ? `<p class="modal-description">${description}</p>` : ''}
+                        
+                            <p><strong>Habitat:</strong> ${info.habitat || 'Not available.'}</p>
+                            <p><strong>Diet:</strong> ${info.diet || 'Not available.'}</p>
+                            <p><strong>Behavior:</strong> ${info.behavior || 'Not available.'}</p>
+                            <p><strong>Curiosities:</strong> ${info.curiosities || 'Not available.'}</p>
+                       
+
+                            
+
+                        `;
+                        }
+
+                        modalGrid.innerHTML = '';
+                        if (modalSubInfo) {
+                            modalSubInfo.style.display = 'none';
+                            modalSubInfo.innerHTML = '';
+                        }
+
+                        if (subtypes.length > 0) {
+                            subtypes.forEach(subtype => {
+                                const subCard = document.createElement('div');
+                                subCard.className = 'modal-card';
+                                subCard.innerHTML = `
+                                <h3>${subtype}</h3>
+                                <p>Click to view information</p>
+                            `;
+                                subCard.style.cursor = 'pointer';
+                                subCard.addEventListener('click', (event) => {
+                                    event.stopPropagation();
+                                    showSubtypeInfo(name, subtype);
+                                });
+                                modalGrid.appendChild(subCard);
+                            });
+                        } else {
+                            modalGrid.innerHTML = '<p>Click a subtype below to see details.</p>';
+                        }
+
+                        modal.style.display = 'block';
+                    });
+                });
+
+                closeBtn.addEventListener('click', () => {
+                    modal.style.display = 'none';
+                });
+
+                window.addEventListener('click', (event) => {
+                    if (event.target === modal) {
+                        modal.style.display = 'none';
+                    }
+                });
+
+                // Info panel functionality
+                const infoPanel = document.getElementById('info-panel');
+                const infoCloseBtn = document.querySelector('.info-close');
+
+                if (infoPanel && infoCloseBtn) {
+                    infoCloseBtn.addEventListener('click', () => {
+                        infoPanel.style.display = 'none';
+                    });
+
+                    window.addEventListener('click', (event) => {
+                        if (event.target === infoPanel) {
+                            infoPanel.style.display = 'none';
+                        }
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MapaAnimalesco | Insectolandya</title>
+</head>
+<body>
+    <header class="head">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span class="logo-mark">i</span> Insectolandya</a>
+            <ul class="nav-links">
+                <li><a href="insects.html">Insects</a></li>
+                <li><a href="reptiles.html">Reptiles</a></li>
+                <li><a href="flowers.html">Flowers</a></li>
+                <li><a href="map.html">MapaAnimalesco</a></li>
+                <li><a href="important.html">Importance</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero hero-small">
+            <span class="eyebrow">MapaAnimalesco</span>
+            <h1>Explore the habitats of insects, flowers and reptiles</h1>
+            <p>Discover where each species lives and thrives in nature.</p>
+        </section>
+        <section class="section map-section">
+            <div class="map-toolbar">
+                <div class="map-search-bar">
+                    <input id="mapSearchInput" type="search" placeholder="Buscar país, região ou ponto..." aria-label="Buscar no mapa">
+                    <button id="mapSearchClear" type="button">Limpar</button>
+                </div>
+                <p class="map-help">Clique em um ponto para ampliar e explorar. Espanha expande com subdivisões regionais.</p>
+            </div>
+            <div class="map-container" id="worldMap">
+                <div class="map-illustration">
+                    <svg class="illustration-map" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet" aria-label="Mapa do mundo ilustrado">
+                        <defs>
+                            <linearGradient id="mapGradient" x1="0" x2="1" y1="0" y2="1">
+                                <stop offset="0%" stop-color="#f5f7f2" />
+                                <stop offset="100%" stop-color="#d9f3e7" />
+                            </linearGradient>
+                            <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#00000022" />
+                            </filter>
+                        </defs>
+                        <rect width="1200" height="600" rx="28" fill="url(#mapGradient)" />
+                        <path id="northAmerica" d="M120 150 Q210 90 320 130 Q360 170 330 240 Q310 280 220 260 Z" fill="#f3b679" filter="url(#shadow)" />
+                        <path id="southAmerica" d="M220 250 Q300 320 295 390 Q250 430 190 360 Z" fill="#f6d681" filter="url(#shadow)" />
+                        <path id="europe" d="M520 100 Q560 70 620 100 Q660 110 650 150 Q620 160 570 146 Z" fill="#95c8d8" filter="url(#shadow)" />
+                        <path id="spainRegion" d="M585 120 Q610 108 638 122 Q652 138 636 152 Q614 148 598 144 Z" fill="#ffeb99" stroke="#548c5a" stroke-width="2" />
+                        <path id="africa" d="M550 210 Q590 260 570 330 Q520 370 470 290 Z" fill="#a5d68a" filter="url(#shadow)" />
+                        <path id="asia" d="M700 120 Q760 110 820 150 Q840 175 810 225 Q740 235 700 170 Z" fill="#fe9d9d" filter="url(#shadow)" />
+                        <path id="australia" d="M900 320 Q940 330 960 360 Q945 395 905 380 Q892 350 900 332 Z" fill="#95c8d8" filter="url(#shadow)" />
+                        <circle cx="760" cy="100" r="14" fill="#f1e4b3" opacity="0.9" />
+                        <circle cx="200" cy="100" r="12" fill="#b8e4c2" opacity="0.9" />
+                        <circle cx="360" cy="80" r="10" fill="#f7c1c1" opacity="0.9" />
+                        <circle cx="540" cy="320" r="8" fill="#ffe9a1" opacity="0.9" />
+                    </svg>
+                    <div class="map-points" id="mapPointsContainer"></div>
+                </div>
+            </div>
+            <div class="region-panel" id="regionPanel">
+                <div class="region-info" id="regionInfo">
+                    <h2>Selecione um ponto no mapa</h2>
+                    <p>Use a busca para encontrar regiões ou clique em um ponto ilustrado para ver mais detalhes.</p>
+                </div>
+                <div class="subregion-detail hidden" id="spainDetail">
+                    <div class="detail-header">
+                        <div>
+                            <h3>Espanha: Regiões e espécies</h3>
+                            <p>Escolha uma área espanhola para ver sua fauna e habitat.</p>
+                        </div>
+                        <button id="closeSpainDetail" type="button">Voltar</button>
+                    </div>
+                    <div class="subregion-list">
+                        <article class="subregion-card" data-subregion="catalunya">
+                            <h4>Catalunha</h4>
+                            <p>Borboletas, grilos e jardins mediterrâneos.</p>
+                        </article>
+                        <article class="subregion-card" data-subregion="andalucia">
+                            <h4>Andaluzia</h4>
+                            <p>Besouros do deserto, flores silvestres e aventuras quentes.</p>
+                        </article>
+                        <article class="subregion-card" data-subregion="madrid">
+                            <h4>Madrid</h4>
+                            <p>Parques urbanos e insetos adaptados à cidade.</p>
+                        </article>
+                        <article class="subregion-card" data-subregion="galicia">
+                            <h4>Galícia</h4>
+                            <p>Florestas verdes, marismas e borboletas luminescentes.</p>
+                        </article>
+                        <article class="subregion-card" data-subregion="valencia">
+                            <h4>Valência</h4>
+                            <p>Orvalhos matinais e abelhas nas laranjeiras.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="particles" id="particles"></div>
+    <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">Insectolandya Assistant</div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot">Hello! I'm your nature guide. Ask me anything about insects, flowers, or reptiles!</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Ask me something...">
+            <button id="chatbotSend">➤</button>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>Insectolandya • A journey through charming insects.</p>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mapPointsContainer = document.getElementById('mapPointsContainer');
+            const regionInfo = document.getElementById('regionInfo');
+            const spainDetail = document.getElementById('spainDetail');
+            const closeSpainDetail = document.getElementById('closeSpainDetail');
+            const mapSearchInput = document.getElementById('mapSearchInput');
+            const mapSearchClear = document.getElementById('mapSearchClear');
+            const allMapPaths = document.querySelectorAll('.illustration-map path');
+
+            const defaultPanel = `
+                <h2>Selecione um país no mapa</h2>
+                <p>Pesquise qualquer país e clique nos pontos coloridos para descobrir suas espécies e habitats.</p>
+            `;
+
+            const countriesData = [
+                { id: 'canada', label: 'Canadá', title: 'Canadá', description: 'Terras frias, florestas boreais e lagos cristalinos.', species: ['Besouros azuis', 'Borboletas de verão', 'Libélulas'], top: '15%', left: '18%', highlight: 'northAmerica' },
+                { id: 'usa', label: 'Estados Unidos', title: 'Estados Unidos', description: 'Habitat diverso, de florestas a desertos e praias.', species: ['Libélulas', 'Besouros', 'Vespas', 'Abelhas'], top: '23%', left: '24%', highlight: 'northAmerica' },
+                { id: 'mexico', label: 'México', title: 'México', description: 'Clima tropical e desertos com vida vibrante.', species: ['Borboletas monarcas', 'Besouros coloridos', 'Grilos'], top: '32%', left: '24%', highlight: 'northAmerica' },
+                { id: 'brazil', label: 'Brasil', title: 'Brasil', description: 'Amazônia e matas tropicais repletas de espécies exóticas.', species: ['Borboletas', 'Formigas cortadeiras', 'Besouros'], top: '54%', left: '36%', highlight: 'southAmerica' },
+                { id: 'argentina', label: 'Argentina', title: 'Argentina', description: 'Regiões frias e pampas com insetos únicos.', species: ['Besouros noturnos', 'Libélulas', 'Abelhas de campo'], top: '72%', left: '35%', highlight: 'southAmerica' },
+                { id: 'colombia', label: 'Colômbia', title: 'Colômbia', description: 'Nebulosas montanhas e florestas tropicais cheias de vida.', species: ['Borboletas azuis', 'Mariposas', 'Besouros verde'], top: '44%', left: '29%', highlight: 'southAmerica' },
+                { id: 'peru', label: 'Peru', title: 'Peru', description: 'Selvas e montanhas com belas espécies tropicais.', species: ['Besouros amazônicos', 'Libélulas de rio', 'Borboletas'], top: '58%', left: '33%', highlight: 'southAmerica' },
+                { id: 'uk', label: 'Reino Unido', title: 'Reino Unido', description: 'Clima temperado com jardins urbanos e florestas antigas.', species: ['Joaninhas', 'Abelhas', 'Borboletas'], top: '18%', left: '55%', highlight: 'europe' },
+                { id: 'france', label: 'França', title: 'França', description: 'Campos floridos e vinhas com vida natural abundante.', species: ['Abelhas', 'Borboletas', 'Besouros'], top: '23%', left: '57%', highlight: 'europe' },
+                { id: 'germany', label: 'Alemanha', title: 'Alemanha', description: 'Florestas e parques históricos com fauna adaptada.', species: ['Joaninhas', 'Libélulas', 'Abelhas'], top: '21%', left: '62%', highlight: 'europe' },
+                { id: 'spain', label: 'Espanha', title: 'Espanha', description: 'Clima mediterrâneo, jardins, florestas e praias ensolaradas.', species: ['Mariposas', 'Grilos', 'Abelhas selvagens', 'Besouros'], top: '29%', left: '54%', highlight: 'spainRegion', expand: true },
+                { id: 'italy', label: 'Itália', title: 'Itália', description: 'Costa mediterrânea e campos com plantas aromáticas e insetos.', species: ['Abelhas de lavanda', 'Borboletas', 'Besouros'], top: '26%', left: '66%', highlight: 'europe' },
+                { id: 'russia', label: 'Rússia', title: 'Rússia', description: 'Terras frias e florestas boreais com espécies resistentes.', species: ['Besouros', 'Mosquitos', 'Libélulas'], top: '13%', left: '75%', highlight: 'europe' },
+                { id: 'egypt', label: 'Egito', title: 'Egito', description: 'Desertos e oásis com animais adaptados ao calor.', species: ['Besouros do deserto', 'Libélulas de rio', 'Abelhas'], top: '35%', left: '60%', highlight: 'africa' },
+                { id: 'nigeria', label: 'Nigéria', title: 'Nigéria', description: 'Florestas tropicais e savanas com insetos poderosos.', species: ['Termites', 'Besouros brilhantes', 'Borboletas'], top: '45%', left: '56%', highlight: 'africa' },
+                { id: 'kenya', label: 'Quênia', title: 'Quênia', description: 'Savanas e planícies com vida selvagem diversificada.', species: ['Libélulas', 'Besouros', 'Borboletas'], top: '48%', left: '62%', highlight: 'africa' },
+                { id: 'morocco', label: 'Marrocos', title: 'Marrocos', description: 'Desertos e atlas com espécies adaptadas ao calor seco.', species: ['Besouros', 'Abelhas do deserto', 'Grilos'], top: '28%', left: '48%', highlight: 'africa' },
+                { id: 'india', label: 'Índia', title: 'Índia', description: 'Florestas e monções com vida selvagem rica.', species: ['Borboletas', 'Abelhas', 'Besouros exóticos'], top: '42%', left: '75%', highlight: 'asia' },
+                { id: 'china', label: 'China', title: 'China', description: 'Montanhas e florestas cheias de espécies coloridas.', species: ['Borboletas', 'Besouros', 'Libélulas'], top: '30%', left: '80%', highlight: 'asia' },
+                { id: 'japan', label: 'Japão', title: 'Japão', description: 'Ilhas floridas e florestas com vida delicada.', species: ['Borboletas', 'Abelhas', 'Besouros'], top: '25%', left: '89%', highlight: 'asia' },
+                { id: 'indonesia', label: 'Indonésia', title: 'Indonésia', description: 'Arquipélago tropical com fauna exótica e florestas úmidas.', species: ['Borboletas gigantes', 'Besouros tropicais', 'Abelhas'], top: '50%', left: '84%', highlight: 'asia' },
+                { id: 'australia', label: 'Austrália', title: 'Austrália', description: 'Outback e praia com espécies adaptadas ao clima seco.', species: ['Besouros', 'Abelhas nativas', 'Borboletas'], top: '64%', left: '88%', highlight: 'australia' }
+            ];
+
+            const countryMap = Object.fromEntries(countriesData.map(country => [country.id, country]));
+
+            countriesData.forEach(country => {
+                const point = document.createElement('button');
+                point.type = 'button';
+                point.className = 'map-point';
+                point.style.top = country.top;
+                point.style.left = country.left;
+                point.dataset.country = country.id;
+                point.dataset.label = country.label;
+                point.innerHTML = `<span class="map-tooltip">${country.label}</span>`;
+                point.setAttribute('aria-label', country.label);
+                mapPointsContainer.appendChild(point);
+            });
+
+            const mapPoints = document.querySelectorAll('#mapPointsContainer .map-point');
+
+            function clearHighlights() {
+                allMapPaths.forEach(path => path.classList.remove('active'));
+            }
+
+            function highlightRegion(pathId) {
+                clearHighlights();
+                const target = document.getElementById(pathId);
+                if (target) {
+                    target.classList.add('active');
+                }
+            }
+
+            function updateCountryPanel(country) {
+                regionInfo.innerHTML = `
+                    <h2>${country.title}</h2>
+                    <p>${country.description}</p>
+                    <p><strong>Espécies:</strong> ${country.species.join(', ')}</p>
+                `;
+                if (country.expand) {
+                    regionInfo.innerHTML += '<p><em>Clique em Espanha para ver subdivisões regionais.</em></p>';
+                }
+            }
+
+            function showSpainDetail() {
+                spainDetail.classList.remove('hidden');
+                regionInfo.innerHTML = `
+                    <h2>Espanha</h2>
+                    <p>Explore as principais regiões espanholas e descubra como cada área tem sua própria vida selvagem.</p>
+                `;
+                highlightRegion('spainRegion');
+            }
+
+            function hideSpainDetail() {
+                spainDetail.classList.add('hidden');
+                regionInfo.innerHTML = defaultPanel;
+                clearHighlights();
+            }
+
+            function updateSubregionPanel(subregionKey) {
+                const info = {
+                    catalunya: {
+                        title: 'Catalunha',
+                        description: 'Região mediterrânea onde borboletas e grilos convivem em jardins antigos.',
+                        species: ['Borboletas-monarcas', 'Grilos-verdes', 'Abelhas de lavanda']
+                    },
+                    andalucia: {
+                        title: 'Andaluzia',
+                        description: 'Terras quentes com besouros do deserto e flores silvestres vibrantes.',
+                        species: ['Besouros do sol', 'Abelhas rurais', 'Borboletas laranja']
+                    },
+                    madrid: {
+                        title: 'Madrid',
+                        description: 'Capital urbana onde insetos se adaptam a parques e corredores verdes.',
+                        species: ['Abelhas urbanas', 'Borboletas de parque', 'Joaninhas']
+                    },
+                    galicia: {
+                        title: 'Galícia',
+                        description: 'Florestas verdes e marismas onde borboletas e libélulas florescem.',
+                        species: ['Borboletas azuis', 'Libélulas', 'Besouros de musgo']
+                    },
+                    valencia: {
+                        title: 'Valência',
+                        description: 'Região do litoral com laranjais, orvalhos matinais e abelhas ativas.',
+                        species: ['Abelhas de laranja', 'Borboletas de jardim', 'Besouros de flores']
+                    }
+                }[subregionKey];
+                if (!info) return;
+                regionInfo.innerHTML = `
+                    <h2>${info.title}</h2>
+                    <p>${info.description}</p>
+                    <p><strong>Espécies:</strong> ${info.species.join(', ')}</p>
+                `;
+            }
+
+            function filterMapPoints() {
+                const query = mapSearchInput.value.trim().toLowerCase();
+                let found = false;
+                mapPoints.forEach(point => {
+                    const label = point.dataset.label.toLowerCase();
+                    const visible = !query || label.includes(query);
+                    point.classList.toggle('hidden', !visible);
+                    point.classList.toggle('search-match', query && visible);
+                    if (visible) found = true;
+                });
+
+                if (!query) {
+                    regionInfo.innerHTML = defaultPanel;
+                    return;
+                }
+
+                regionInfo.innerHTML = found
+                    ? `<h2>Resultados para "${query}"</h2><p>Clique no país listado para explorar o habitat.</p>`
+                    : `<h2>Nenhuma correspondência</h2><p>Tente outro país ou região como "Espanha", "Brasil" ou "Japão".</p>`;
+            }
+
+            mapPoints.forEach(point => {
+                point.addEventListener('click', () => {
+                    const countryId = point.dataset.country;
+                    const country = countryMap[countryId];
+                    if (!country) return;
+
+                    if (countryId === 'spain') {
+                        showSpainDetail();
+                        return;
+                    }
+
+                    hideSpainDetail();
+                    updateCountryPanel(country);
+                    highlightRegion(country.highlight);
+                });
+            });
+
+            closeSpainDetail.addEventListener('click', hideSpainDetail);
+            mapSearchInput.addEventListener('input', filterMapPoints);
+            mapSearchClear.addEventListener('click', () => {
+                mapSearchInput.value = '';
+                filterMapPoints();
+                mapSearchInput.focus();
+            });
+
+            document.querySelectorAll('.subregion-card').forEach(card => {
+                card.addEventListener('click', () => {
+                    updateSubregionPanel(card.dataset.subregion);
+                });
+            });
+
+            filterMapPoints();
+        });
+    </script>
+</body>
+</html></content>
+<parameter name="filePath">c:\Users\janel\OneDrive\Desktop\Insectolandya\map.html

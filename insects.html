@@ -1,0 +1,598 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="shortcut icon" href="dragao-barbudo-icon.ico" type="image/x-icon" width="40" height="40">
+    <link rel="stylesheet" href="style.css">
+    <title>Insects | Insectolandya</title>
+</head>
+<body>
+    <header class="head">
+        <nav class="navbar">
+            <a class="logo" href="index.html"><span class="logo-mark">i</span> Insectolandya</a>
+            <ul class="nav-links">
+                <li><a href="insects.html">Insects</a></li>
+                <li><a href="reptiles.html">Reptiles</a></li>
+                <li><a href="flowers.html">Flowers</a></li>
+                <li><a href="map.html">MapaAnimalesco</a></li>
+                <li><a href="important.html">Importance</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero hero-small">
+            <span class="eyebrow">Insects</span>
+            <h1>Meet some enchanting species</h1>
+            <p>From the buzzing bumblebee to the butterfly dancing between flowers, nature is full of incredible characters.</p>
+        </section>
+        <section class="section insect-filter">
+            <div class="search-panel">
+                <div class="search-bar">
+                    <input id="searchInput" type="search" placeholder="Search for an insect..." aria-label="Search insect">
+                    <button id="clearSearch" type="button" class="btn btn-outlined">Clear</button>
+                </div>
+                <div class="letter-filter" id="letterFilter">
+                    <button type="button" class="letter-btn active" data-letter="">All</button>
+                    <button type="button" class="letter-btn" data-letter="A">A</button>
+                    <button type="button" class="letter-btn" data-letter="B">B</button>
+                    <button type="button" class="letter-btn" data-letter="C">C</button>
+                    <button type="button" class="letter-btn" data-letter="D">D</button>
+                    <button type="button" class="letter-btn" data-letter="F">F</button>
+                    <button type="button" class="letter-btn" data-letter="L">L</button>
+                    <button type="button" class="letter-btn" data-letter="M">M</button>
+                    <button type="button" class="letter-btn" data-letter="S">S</button>
+                </div>
+                <div class="filter-section">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="habitat-forest">Forest</button>
+                    <button class="filter-btn" data-filter="habitat-garden">Garden</button>
+                    <button class="filter-btn" data-filter="habitat-lake">Lake</button>
+                    <button class="filter-btn" data-filter="venomous">Venomous</button>
+                    <button class="filter-btn" data-filter="nocturnal">Nocturnal</button>
+                    <button class="filter-btn" data-filter="flying">Flying</button>
+                    <button class="filter-btn" data-filter="rare">Rare</button>
+                </div>
+            </div>
+            <div class="cards-grid" id="insectGrid">
+                <article class="card insect-card" data-name="Bee" data-letter="B" data-subtypes='["Queen Bee", "Worker Bee", "Drone"]'>
+                    <h3>Bee</h3>
+                    <p>Pollinator of flowers and guardian of the hive.</p>
+                </article>
+                <article class="card insect-card" data-name="Butterfly" data-letter="B" data-subtypes='["Monarch Butterfly", "Blue Butterfly", "White Butterfly"]'>
+                    <h3>Butterfly</h3>
+                    <p>Colorful wings that dance between petals and fields.</p>
+                </article>
+                <article class="card insect-card" data-name="Cicada" data-letter="C" data-subtypes='["Green Cicada", "Black Cicada", "Golden Cicada"]'>
+                    <h3>Cicada</h3>
+                    <p>Summer song that echoes through branches and leaves at dusk.</p>
+                </article>
+                <article class="card insect-card" data-name="Damselfly" data-letter="D" data-subtypes='["Blue Damselfly", "Red Damselfly", "Yellow Damselfly"]'>
+                    <h3>Damselfly</h3>
+                    <p>Elegant damselfly that flies over peaceful lakes and gardens.</p>
+                </article>
+                <article class="card insect-card" data-name="Beetle" data-letter="B" data-subtypes='["Golden Beetle", "Green Beetle", "Black Beetle"]'>
+                    <h3>Beetle</h3>
+                    <p>Guardians of the soil that help renew the forest.</p>
+                </article>
+                <article class="card insect-card" data-name="Ant" data-letter="A" data-subtypes='["Worker Ant", "Soldier Ant", "Queen Ant"]'>
+                    <h3>Ant</h3>
+                    <p>Small worker with strength, organization and courage.</p>
+                </article>
+                <article class="card insect-card" data-name="Cricket" data-letter="C" data-subtypes='["Field Cricket", "House Cricket", "Tropical Cricket"]'>
+                    <h3>Cricket</h3>
+                    <p>Night sound and gentle step among grass and flowers.</p>
+                </article>
+                <article class="card insect-card" data-name="Ladybug" data-letter="L" data-subtypes='["Red Ladybug", "Yellow Ladybug", "Black Ladybug"]'>
+                    <h3>Ladybug</h3>
+                    <p>Small red spot that brings luck to the gardens.</p>
+                </article>
+                <article class="card insect-card" data-name="Dragonfly" data-letter="D" data-subtypes='["Blue Dragonfly", "Green Dragonfly", "Red Dragonfly"]'>
+                    <h3>Dragonfly</h3>
+                    <p>Light hunter that flies close to the water with delicacy.</p>
+                </article>
+                <article class="card insect-card" data-name="Moth" data-letter="M" data-subtypes='["Night Moth", "Day Moth", "Giant Moth"]'>
+                    <h3>Moth</h3>
+                    <p>Night visitor with soft patterns and mysteries.</p>
+                </article>
+                <article class="card insect-card" data-name="Stink Bug" data-letter="S" data-subtypes='["Green Stink Bug", "Brown Stink Bug", "Black Stink Bug"]'>
+                    <h3>Stink Bug</h3>
+                    <p>Curious insect that hides between leaves and flowers.</p>
+                </article>
+                <article class="card insect-card" data-name="Firefly" data-letter="F" data-subtypes='["Green Firefly", "Yellow Firefly", "Blue Firefly"]'>
+                    <h3>Firefly</h3>
+                    <p>Points of light in darkness that enchant the garden.</p>
+                </article>
+                <article class="card insect-card" data-name="Bumblebee" data-letter="B" data-subtypes='["European Bumblebee", "Asian Bumblebee", "African Bumblebee"]'>
+                    <h3>Bumblebee</h3>
+                    <p>Strong and friendly pollinator among the flowers.</p>
+                </article>
+            </div>
+            <p class="no-results" id="noResults">No insects found for your search.</p>
+        </section>
+        <section class="section map-section">
+            <h2>MapaAnimalesco - Insect Habitats</h2>
+            <p>Explore different regions and discover where insects live in nature.</p>
+            <div class="map-container" id="insectMap">
+                <div class="map-point" style="top: 20%; left: 30%;" data-region="forest">
+                    <div class="map-tooltip">Forest Region<br>Rich in beetles and butterflies</div>
+                </div>
+                <div class="map-point" style="top: 40%; left: 60%;" data-region="garden">
+                    <div class="map-tooltip">Garden Area<br>Home to bees and ladybugs</div>
+                </div>
+                <div class="map-point" style="top: 60%; left: 20%;" data-region="lake">
+                    <div class="map-tooltip">Lake Environment<br>Dragonflies and damselflies thrive here</div>
+                </div>
+                <div class="map-point" style="top: 70%; left: 70%;" data-region="desert">
+                    <div class="map-tooltip">Desert Region<br>Adaptable insects like ants</div>
+                </div>
+            </div>
+        </section>
+        <section class="section achievements-section">
+            <h2>Your Insect Exploration Achievements</h2>
+            <div class="achievement-grid" id="achievements">
+                <div class="achievement" data-achievement="explorer">
+                    <div class="achievement-icon">🐛</div>
+                    <h4>Insect Explorer</h4>
+                    <p>Viewed 5 different insects</p>
+                </div>
+                <div class="achievement" data-achievement="butterfly-master">
+                    <div class="achievement-icon">🦋</div>
+                    <h4>Butterfly Master</h4>
+                    <p>Learned about butterflies</p>
+                </div>
+                <div class="achievement" data-achievement="bee-friend">
+                    <div class="achievement-icon">🐝</div>
+                    <h4>Bee Friend</h4>
+                    <p>Discovered bee species</p>
+                </div>
+                <div class="achievement" data-achievement="night-explorer">
+                    <div class="achievement-icon">🌙</div>
+                    <h4>Night Explorer</h4>
+                    <p>Found nocturnal insects</p>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <article class="fact-card">
+                <h3>Curious Fact</h3>
+                <p>Did you know that bees can recognize human faces? They use their complex vision to identify and remember people who have been kind to their hives.</p>
+            </article>
+            <article class="fact-card">
+                <h3>Amazing Behavior</h3>
+                <p>Butterflies taste with their feet! They have taste receptors on their legs that help them find the right plants for laying eggs.</p>
+            </article>
+        </section>
+        <section class="section cards-grid">
+            <article class="card">
+                <h2>Green Thumb</h2>
+                <p>Insects that love nectar also help create more vibrant gardens.</p>
+            </article>
+            <article class="card">
+                <h2>Scales and Petals</h2>
+                <p>The contrast between insects and plants brings a unique and passionate aesthetic.</p>
+            </article>
+        </section>
+    </main>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div class="modal-body" id="modal-body">
+                <div class="modal-image" id="modal-image"></div>
+                <div class="modal-details" id="modal-details"></div>
+            </div>
+            <div class="modal-grid" id="modal-grid"></div>
+            <div id="modal-sub-info" class="modal-sub-info"></div>
+        </div>
+    </div>
+    <div id="info-panel" class="info-panel">
+        <div class="info-content">
+            <span class="info-close">&times;</span>
+            <h2 id="info-title"></h2>
+            <div id="info-details"></div>
+        </div>
+    </div>
+    <div class="particles" id="particles"></div>
+    <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">Insectolandya Assistant</div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot">Hello! I'm your nature guide. Ask me anything about insects, flowers, or reptiles!</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Ask me something...">
+            <button id="chatbotSend">➤</button>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>Insectolandya • A journey through charming insects.</p>
+    </footer>
+    <script>
+        const cardSoundMap = {
+            Bee: 'The bee buzzing cheerfully among the flowers.',
+            Butterfly: 'The soft sound of butterfly wings spreads like a whisper.',
+            Cicada: 'The cicada sings a vibrant summer chorus.',
+            Damselfly: 'The damselfly flaps its wings with a light buzz over the water.',
+            Beetle: 'The beetle grazes the leaves with delicate steps.',
+            Ant: 'The ant carries its food with firm and precise steps.',
+            Cricket: 'The cricket sings its night song while jumping between leaves.',
+            Ladybug: 'The ladybug walks gently over bright petals.',
+            Dragonfly: 'The dragonfly buzzing lightly cuts through the air over the lake.',
+            Moth: 'The moth flies silently through the calm night.',
+            'Stink Bug': 'The stink bug moves between plants with a discreet whisper.',
+            Firefly: 'The firefly shines silently like a small living light.',
+            Bumblebee: 'The bumblebee produces a deep and friendly sound in gardening.'
+        };
+
+        const cardInfoMap = {
+            Bee: {
+                note: 'As abelhas são vitais para a sobrevivência humana e o equilíbrio da Terra, sendo responsáveis pela polinização de cerca de 75% das culturas alimentares globais. Existem mais de 20.000 espécies de abelhas no mundo, mas apenas cinco são capazes de produzir mel',
+                queen: 'É a única fêmea fértil e a maior abelha da colmeia. A sua única função é pôr ovos (até 2.000 por dia) para garantir a continuidade da colónia.',
+                workers: 'Fêmeas inférteis que realizam todo o trabalho, desde a limpeza e proteção da colmeia até à recolha de néctar e pólen.',
+                Drones: 'Machos cuja função exclusiva é fecundar a rainha durante o voo nupcial. Após a cópula, eles morrem',
+                habitat: 'Forests, fields and gardens.',
+                diet: 'Nectar and pollen from flowers.',
+                behavior: 'Lives in organized colonies with queen, workers and drones.',
+                curiosities: {
+                    Five_Eyes: 'Possuem dois olhos compostos grandes para detetar movimento e luz polarizada, e três olhos pequenos (ocelos) no topo da cabeça para detetar intensidade luminosa.',
+                    Communication: 'Utilizam a "dança das abelhas" para indicar às companheiras a localização exata de fontes de alimento.',
+                    Keen_Senses: 'Têm um olfato extremamente desenvolvido, capaz de detetar cheiros a quilómetros de distância.',
+                    Honey_Production: 'Para produzir apenas 1 kg de mel, as abelhas precisam de visitar entre 4 a 5 milhões de flores. Individualmente, uma abelha produz apenas cerca de 5 gramas de mel durante toda a sua vida',
+                },
+                Ecological_Importance: 'Além da produção de mel, cera, própolis e geleia real, o papel mais crítico das abelhas é a polinização. Ao transportarem pólen entre as flores, permitem a fertilização que origina frutos e sementes. Sem elas, a biodiversidade e a segurança alimentar mundial estariam em sério risco.'
+            },
+            Butterfly: {
+                habitat: 'Gardens, forests and open fields.',
+                diet: 'Nectar from flowers.',
+                behavior: 'Undergo complete metamorphosis: egg, larva, pupa and adult.',
+                curiosities: 'Some species migrate thousands of kilometers.'
+            },
+            Cicada: {
+                habitat: 'Trees and shrubs.',
+                diet: 'Plant sap.',
+                behavior: 'Spend most of their life underground as nymphs.',
+                curiosities: 'The male sings to attract females and defend territory.'
+            },
+            Damselfly: {
+                habitat: 'Lakes, rivers and wetlands.',
+                diet: 'Small insects.',
+                behavior: 'Are agile predators and fly quickly.',
+                curiosities: 'Also known as damselfly-dragonflies.'
+            },
+            Beetle: {
+                habitat: 'Tropical forests and savannas.',
+                diet: 'Organic matter in decomposition.',
+                behavior: 'Roll dung balls for feeding and reproduction.',
+                curiosities: 'Symbolized resurrection in ancient Egypt.'
+            },
+            Ant: {
+                habitat: 'Soil, trees and human constructions.',
+                diet: 'Nectar, seeds and other insects.',
+                behavior: 'Live in complex colonies with divisions of labor.',
+                curiosities: 'Can carry up to 50 times their body weight.'
+            },
+            Cricket: {
+                habitat: 'Grasslands, forests and fields.',
+                diet: 'Leaves, seeds and small insects.',
+                behavior: 'Sing at night for communication.',
+                curiosities: 'Are indicators of sound pollution.'
+            },
+            Ladybug: {
+                habitat: 'Gardens, fields and forests.',
+                diet: 'Aphids and other small insects.',
+                behavior: 'Natural predators of agricultural pests.',
+                curiosities: 'Some species are poisonous for defense.'
+            },
+            Dragonfly: {
+                habitat: 'Lakes, rivers and swamps.',
+                diet: 'Mosquitoes and other flying insects.',
+                behavior: 'Are expert hunters in flight.',
+                curiosities: 'Have 360-degree vision.'
+            },
+            Moth: {
+                habitat: 'Forests and night gardens.',
+                diet: 'Nectar from night flowers.',
+                behavior: 'Active at night and attracted to light.',
+                curiosities: 'Some species have no mouth as adults.'
+            },
+            'Stink Bug': {
+                habitat: 'Plants and leaves.',
+                diet: 'Plant sap.',
+                behavior: 'Can be agricultural pests.',
+                curiosities: 'Some produce strong odors for defense.'
+            },
+            Firefly: {
+                habitat: 'Wet areas and forests.',
+                diet: 'Other insects and nectar.',
+                behavior: 'Use bioluminescence for communication.',
+                curiosities: 'Light is produced by a chemical reaction.'
+            },
+            Bumblebee: {
+                habitat: 'Fields and gardens.',
+                diet: 'Nectar and pollen.',
+                behavior: 'Are male bees.',
+                curiosities: 'Do not produce honey and die after mating.'
+            }
+        };
+
+        const cardImageMap = {
+            Bee: 'Images/B/bee.jpg',
+            Butterfly: 'Images/B/butterfly.jpg',
+            Cicada: 'Images/C/cicada.jpg',
+            Damselfly: 'Images/D/damselfly.jpg',
+            Beetle: 'Images/B/beetle.jpg',
+            Ant: 'Images/A/ant.jpg',
+            Cricket: 'Images/C/cricket.jpg',
+            Ladybug: 'Images/L/ladybug.jpg',
+            Dragonfly: 'Images/D/dragonfly.jpg',
+            Moth: 'Images/M/moth.jpg',
+            'Stink Bug': 'Images/S/stink-bug.jpg',
+            Firefly: 'Images/F/firefly.jpg',
+            Bumblebee: 'Images/B/bumblebee.jpg'
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.getElementById('searchInput');
+            const clearSearch = document.getElementById('clearSearch');
+            const letterButtons = document.querySelectorAll('.letter-btn');
+            const insectCards = document.querySelectorAll('.insect-card');
+            const noResults = document.getElementById('noResults');
+            let activeLetter = '';
+
+            if (!searchInput || !clearSearch || !noResults || !letterButtons.length || !insectCards.length) {
+                // Page does not contain the filter/search UI, so do nothing.
+                return;
+            }
+
+            function playText(text) {
+                if ('speechSynthesis' in window) {
+                    window.speechSynthesis.cancel();
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.rate = 0.95;
+                    utterance.pitch = 1.05;
+                    utterance.lang = 'en-US';
+                    window.speechSynthesis.speak(utterance);
+                } else {
+                    alert('Your browser does not support voice audio.');
+                }
+            }
+
+            function createInfoButton(card) {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'info-btn';
+                button.setAttribute('aria-label', `Information about ${card.dataset.name}`);
+                button.innerHTML = `<span class="info-icon"></span> Info`;
+                button.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    showInfoPanel(card.dataset.name);
+                });
+                card.appendChild(button);
+            }
+
+            function showInfoPanel(name) {
+                const infoPanel = document.getElementById('info-panel');
+                const infoTitle = document.getElementById('info-title');
+                const infoDetails = document.getElementById('info-details');
+                const info = cardInfoMap[name];
+
+                if (infoPanel && infoTitle && infoDetails && info) {
+                    infoTitle.textContent = `Information about ${name}`;
+                    infoDetails.innerHTML = `
+                    <p><strong>Habitat:</strong> ${info.habitat}</p>
+                    <p><strong>Diet:</strong> ${info.diet}</p>
+                    <p><strong>Behavior:</strong> ${info.behavior}</p>
+                    <p><strong>Curiosities:</strong> ${info.curiosities}</p>
+                `;
+                    infoPanel.style.display = 'block';
+                }
+            }
+
+            function showSubtypeInfo(name, subtype) {
+                const modalSubInfo = document.getElementById('modal-sub-info');
+                const info = cardInfoMap[name];
+
+                if (modalSubInfo && info) {
+                    modalSubInfo.innerHTML = `
+                    <div class="sub-info-card">
+                        <h4>${subtype}</h4>
+                        <p><strong>nota:</strong> ${info.nota || 'Not available.'}</p>
+                        <p><strong>Queen:</strong> ${info.queen || 'Not available.'}</p>
+                        <p><strong>Workers:</strong> ${info.workers || 'Not available.'}</p>
+                        <p><strong>Drones:</strong> ${info.Drones || 'Not available.'}</p>
+                        <p><strong>Habitat:</strong> ${info.habitat}</p>
+                        <p><strong>Diet:</strong> ${info.diet}</p>
+                        <p><strong>Behavior:</strong> ${info.behavior}</p>
+                        <p><strong>Curiosities:</strong> ${info.curiosities}</p>
+                        <p><strong>Curiosities:</strong> ${info.curiosities}</p>
+                        <p><strong>Ecological Importance:</strong> ${info.Ecological_Importance || 'Not available.'}</p>
+                        <p><strong>Curiosities:'Five_Eyes'</strong> ${info.Curiosities, 'Five_Eyes' || 'Not available.'}</p>
+
+
+                    </div>
+                `;
+                    modalSubInfo.style.display = 'block';
+                }
+            }
+
+            function normalizeText(text) {
+                return text
+                    .normalize('NFD')
+                    .replace(/[\u0300-\u036f]/g, '')
+                    .toLowerCase();
+            }
+
+            function filterInsects() {
+                const query = normalizeText(searchInput.value.trim());
+                let visibleCount = 0;
+
+                insectCards.forEach(card => {
+                    const name = normalizeText(card.dataset.name);
+                    const letter = normalizeText(card.dataset.letter);
+                    const matchesLetter = !activeLetter || letter === activeLetter;
+                    const matchesSearch = !query || name.includes(query);
+
+                    if (matchesLetter && matchesSearch) {
+                        card.style.display = '';
+                        visibleCount += 1;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+
+                noResults.style.display = visibleCount ? 'none' : 'block';
+            }
+
+            function setActiveLetter(letterButton) {
+                letterButtons.forEach(button => button.classList.remove('active'));
+                letterButton.classList.add('active');
+                activeLetter = normalizeText(letterButton.dataset.letter);
+                searchInput.value = '';
+                filterInsects();
+            }
+
+            letterButtons.forEach(button => {
+                button.type = 'button';
+                button.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    setActiveLetter(button);
+                });
+            });
+
+            const allButton = document.querySelector('.letter-btn[data-letter=""]');
+
+            searchInput.addEventListener('input', () => {
+                activeLetter = '';
+                letterButtons.forEach(button => button.classList.remove('active'));
+                if (allButton) allButton.classList.add('active');
+                filterInsects();
+            });
+
+            searchInput.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter') {
+                    event.preventDefault();
+                    filterInsects();
+                }
+            });
+
+            searchInput.addEventListener('search', (event) => {
+                event.preventDefault();
+                filterInsects();
+            });
+
+            clearSearch.addEventListener('click', () => {
+                searchInput.value = '';
+                activeLetter = '';
+                letterButtons.forEach(button => button.classList.remove('active'));
+                if (allButton) allButton.classList.add('active');
+                filterInsects();
+            });
+
+            insectCards.forEach(card => createInfoButton(card));
+            filterInsects();
+
+            // Modal functionality
+            const modal = document.getElementById('modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalBody = document.getElementById('modal-body');
+            const modalImage = document.getElementById('modal-image');
+            const modalDetails = document.getElementById('modal-details');
+            const modalGrid = document.getElementById('modal-grid');
+            const modalSubInfo = document.getElementById('modal-sub-info');
+            const closeBtn = document.querySelector('.close');
+
+            if (modal && modalTitle && modalBody && modalGrid && closeBtn) {
+                insectCards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        const name = card.dataset.name;
+                        const subtypes = JSON.parse(card.dataset.subtypes || '[]');
+                        const description = card.querySelector('p')?.textContent?.trim() || '';
+                        const imageSrc = cardImageMap[name] || '';
+                        const info = cardInfoMap[name] || {};
+
+                        modalTitle.textContent = `${name}`;
+                        if (modalImage) {
+                            if (imageSrc) {
+                                modalImage.innerHTML = `<img src="${imageSrc}" alt="${name}" onerror="this.parentElement.classList.add('image'); this.style.display = 'none';" />`;
+                            } else {
+                                modalImage.innerHTML = `<div class="image-placeholder">No image available</div>`;
+                            }
+                        }
+
+                        if (modalDetails) {
+                            modalDetails.innerHTML = `
+                            ${description ? `<p class="modal-description">${description}</p>` : ''}
+                        
+                            <p><strong>Habitat:</strong> ${info.habitat || 'Not available.'}</p>
+                            <p><strong>Diet:</strong> ${info.diet || 'Not available.'}</p>
+                            <p><strong>Behavior:</strong> ${info.behavior || 'Not available.'}</p>
+                            <p><strong>Curiosities:</strong> ${info.curiosities || 'Not available.'}</p>
+                       
+
+                            
+
+                        `;
+                        }
+
+                        modalGrid.innerHTML = '';
+                        if (modalSubInfo) {
+                            modalSubInfo.style.display = 'none';
+                            modalSubInfo.innerHTML = '';
+                        }
+
+                        if (subtypes.length > 0) {
+                            subtypes.forEach(subtype => {
+                                const subCard = document.createElement('div');
+                                subCard.className = 'modal-card';
+                                subCard.innerHTML = `
+                                <h3>${subtype}</h3>
+                                <p>Click to view information</p>
+                            `;
+                                subCard.style.cursor = 'pointer';
+                                subCard.addEventListener('click', (event) => {
+                                    event.stopPropagation();
+                                    showSubtypeInfo(name, subtype);
+                                });
+                                modalGrid.appendChild(subCard);
+                            });
+                        } else {
+                            modalGrid.innerHTML = '<p>Click a subtype below to see details.</p>';
+                        }
+
+                        modal.style.display = 'block';
+                    });
+                });
+
+                closeBtn.addEventListener('click', () => {
+                    modal.style.display = 'none';
+                });
+
+                window.addEventListener('click', (event) => {
+                    if (event.target === modal) {
+                        modal.style.display = 'none';
+                    }
+                });
+
+                // Info panel functionality
+                const infoPanel = document.getElementById('info-panel');
+                const infoCloseBtn = document.querySelector('.info-close');
+
+                if (infoPanel && infoCloseBtn) {
+                    infoCloseBtn.addEventListener('click', () => {
+                        infoPanel.style.display = 'none';
+                    });
+
+                    window.addEventListener('click', (event) => {
+                        if (event.target === infoPanel) {
+                            infoPanel.style.display = 'none';
+                        }
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
